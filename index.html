@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Autos - Concesionario</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>🚗 Tienda de Autos Premium</h1>
+        <p>Encuentra el auto de tus sueños</p>
+    </header>
+
+    <main>
+        <!-- Sección de Búsqueda y Filtros -->
+        <section class="filters">
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Buscar por marca o modelo...">
+                <button onclick="buscarAutos()">🔍 Buscar</button>
+            </div>
+            
+            <div class="price-filter">
+                <label for="priceRange">Rango de precios:</label>
+                <input type="range" id="priceRange" min="0" max="100000" value="100000" step="1000">
+                <span id="priceValue">$100,000</span>
+                <button onclick="filtrarPorPrecio()">💰 Filtrar por Precio</button>
+            </div>
+
+            <div class="filter-buttons">
+                <button onclick="mostrarTodos()">📋 Mostrar Todos</button>
+                <button onclick="resetearFiltros()">🔄 Resetear</button>
+            </div>
+        </section>
+
+        <!-- Sección de Resultados -->
+        <section class="results">
+            <h2 id="resultsTitle">Todos nuestros autos</h2>
+            <div id="resultsCount" class="results-count"></div>
+            <div id="autosContainer" class="autos-container">
+                <!-- Los autos se mostrarán aquí dinámicamente -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Tienda de Autos Premium. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
